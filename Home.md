@@ -1,7 +1,7 @@
 # **ProStats**
 An easy-to-use personal play statistics app for the MOBA DOTA! We use the OpenDota api to retrieve and display information about how well you play on your favorite heroes, as well as match specific data! Simply plug in your SteamID, select the hero, and we will give you key statistics of your gameplay on that hero! To find data about your match, all your need is your public match ID. 
 
-![](images/1.PNG)
+![](/images/1.PNG)
 
 ## How to use
 1. Download and install github desktop.
