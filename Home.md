@@ -1,5 +1,8 @@
 # **ProStats**
-An easy to use personal play statistics app for the MOBA DOTA! We use the OpenDota api to retrieve retrieve and display information about how well you play on your favorite heroes! Simply plug in your SteamID, select the hero, and we will give you key statistics of your gameplay on that hero!
+An easy-to-use personal play statistics app for the MOBA DOTA! We use the OpenDota api to retrieve and display information about how well you play on your favorite heroes, as well as match specific data! Simply plug in your SteamID, select the hero, and we will give you key statistics of your gameplay on that hero! To find data about your match, all your need is your public match ID. 
+
+[[/images/1.PNG|Landing Page]
+
 ## How to use
 1. Download and install github desktop.
 2. Clone the repository to your machine using github desktop.
@@ -9,7 +12,14 @@ An easy to use personal play statistics app for the MOBA DOTA! We use the OpenDo
 6. Once npm has been installed, run the command "meteor npm run start".
 7. After the app has been started, a local port will be displayed such as "http://localhost:3000/".
 8. Using the web browser of your choice navigate to the displayed port.
+
 ### Licensing
 Feel free to fork and make your own custom changes to this code.
+
 ### Contact us
+Sam Zyskowski
+Jeffery Wood
+James Bennet
+Christopher Lau
+
 prostatsdota@gmail.com
