@@ -17,9 +17,9 @@ An easy-to-use personal play statistics app for the MOBA DOTA! We use the OpenDo
 Feel free to fork and make your own custom changes to this code.
 
 ### Contact us
-Sam Zyskowski
-Jeffery Wood
-James Bennet
-Christopher Lau
+Sam Zyskowski </br>
+Jeffery Wood </br>
+James Bennet </br>
+Christopher Lau </br>
 
 prostatsdota@gmail.com
